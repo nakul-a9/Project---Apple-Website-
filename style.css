@@ -1,0 +1,375 @@
+/* --- CSS Boilerplate --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+}
+.navdekstop{
+    display: none;
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    background-color: #fafafc8d;
+    padding: 10px;
+    gap: 300px;
+    color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+.nav h4{
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+.navleft{
+    display: flex;
+    /* background-color: aquamarine; */
+}
+.navright{
+    display: flex;
+    gap: 23px;
+    /* background-color: aqua; */
+}
+.box{
+    margin-top: 30px;
+    text-align: center;
+    background-image: url(./1.jpg);
+    background-size: cover;
+    background-position: center;
+    /* background-color: red; */
+    height: 500px;
+}
+.text{
+    /* background-color: aqua; */
+    color: black;
+    padding-top: 300px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.text h1{
+    font-size: 2rem;
+}
+.text p{
+    font-size: 1rem;
+    
+}
+.button button{
+    font-size: 1rem;
+    border-radius: 40px;
+    padding: 4px 20px;
+    border: 1px solid #0077ED;
+    color: #0077ED;
+    background-color: transparent;
+}
+.button button:hover{
+    background-color: #0077ED;
+    color: white;
+}
+.box1{
+    height: 600px;
+    width: 100%;
+    background-image: url(./2.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 50px;
+}
+.text1 h1{
+    font-size: 2rem;
+    color: white;
+}
+.text1 p{
+    font-size: 1rem;
+    color: white;
+}
+.button1{
+    /* padding-top: 10px; */
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* padding-top: 20px; */
+}
+.button1 button{
+    border: none;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    padding: 5px 20px;
+    background-color: #0077ED;
+    color: white;
+    
+}
+.button1 :last-child{
+    background-color: transparent;
+    border: 1px solid #0077ED;
+    color: #0077ED;
+}
+.button1 :last-child:hover{
+    background-color: #0077ED;
+    color: white;
+}
+.box2{
+    height: 590px;
+    width: 100%;
+    background-image: url(./3.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+}
+.text2 h1{
+    font-size: 2rem;
+    color: black;
+}
+.text2 p{
+    font-size: 1rem;
+    color: black;
+    line-height: 0.8;
+}
+.box3{
+    margin-top: 10px;
+    padding-top: 40px;
+    height: 600px;
+    width: 100%;
+    background-color: #0077ED;
+    background-image: url(./5.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+.text55 h1{
+    font-size: 2rem;
+    color: black;
+}
+.text55 p{
+    font-size: 1rem;
+    color: black;
+    line-height: 0.5;
+}
+.button2{
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* padding-top: 20px; */
+}
+.button2 button{
+    border: none;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    padding: 5px 20px;
+    background-color: #0077ED;
+    color: white;    
+}
+.button2 :last-child{
+    background-color: transparent;
+    border: 1px solid #0077ED;
+    color: #0077ED;
+}
+.button2 :last-child:hover{
+    background-color: #0077ED;
+    color: white;
+}
+.box4{
+    margin-top: 10px;
+    height: 600px;
+    width: 100%;
+    /* background-color: #0077ED; */
+    background-image: url(./6.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.text4 h1{
+    font-size: 2rem;
+    color: black;
+}
+.text4 p{
+    font-size: 1rem;
+    color: black;
+}
+.box5{
+    margin-top: 10px;
+    height: 600px;
+    width: 100%;
+    /* background-color: #0077ED; */
+    background-image: url(./7.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.box6{
+    margin-top: 10px;
+    height: 600px;
+    width: 100%;
+    /* background-color: #0077ED; */
+    background-image: url(./8.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 40px;
+    color: white;
+}
+.box7{
+    margin-top: 10px;
+    height: 600px;
+    width: 100%;
+    /* background-color: #0077ED; */
+    background-image: url(./9.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 40px;
+}
+.button3{
+    padding-left: 30px;
+}
+.button3 button{
+    border: none;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    padding: 10px 20px;
+    background-color: #0077ED;
+    color: white;  
+}
+.text7{
+    padding-bottom: 10px;
+}
+.text7 h1{
+    font-size: 2rem;
+    color: black;
+}
+.text7 p{
+    font-size: 1rem;
+    color: black;
+    padding-left: 50px;
+    line-height: 0.6;
+}
+.box8{
+    height: 600px;
+    width: 100%;
+    background-color: #0077ED;
+    margin-top: 10px;
+}
+#mobileCarousel {
+    /* padding: 0 18px 18px 18px;  */
+    box-sizing: border-box; 
+}
+.carousel-item {
+    height: 600px; 
+}
+  
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;   
+    object-position: center;
+}
+  
+  
+.carousel-indicators {
+    bottom: -15px; 
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 10px;
+    transform: scale(0.7);
+}
+footer{
+    background-color: #fafafc8d;
+    text-align: center;
+    margin-top: 10px;
+}
+/* Mobile First (default styles tumhare hain hi) */
+
+/* Desktop ke liye layout */
+@media screen and (min-width: 1024px) {
+    main .nav{
+        display: none;
+    }
+    main .navdekstop{
+        display: flex;
+        background-color: #fafafc8d;
+        padding: 10px;
+        justify-content: center;
+        gap: 40px;
+        color: black;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+    }
+    .navdekstop h4{
+        font-size: 0.8rem;
+        opacity: 0.8;
+    }
+    .box, .box1, .box2, .box3, .box4, .box5, .box6, .box7 {
+      height: 80vh; /* thoda flexible */
+    }
+    .box{
+        h1{
+            font-size: 3rem;
+        }
+        p{
+            font-size: 1.5rem;
+        }
+    }
+    .tt{
+        /* background-color: red; */
+        width: 50%;
+        display: flex;
+        margin-left: 350px;
+    }
+    .box1{
+        padding-top: 10px;
+        h1{
+            font-size: 3rem;
+        }
+    }
+    .box2{
+        margin-top: 10px;
+    }
+    .text2 p{
+        line-height: 0.4;
+    }
+    /* Example: box3 aur box4 side by side */
+    .box2, .box3 {
+      display: inline-block;
+      width: 49.5%;
+      vertical-align: top;
+    }
+  
+    .box4, .box5 {
+      display: inline-block;
+      width: 49.5%;
+      vertical-align: top;
+    }
+  
+    .box6, .box7 {
+      display: inline-block;
+      width: 49.5%;
+      vertical-align: top;
+    }
+    #mobileCarousel {
+        max-width: 100%;
+        margin: auto;
+      }
+  }
+  
